@@ -4,14 +4,14 @@ Ubuntu 18.04
 
 Tesla V100
 
-Using python 3.8 (via apt-get install python3.8)
+Using python 3.6
 
 Remember to upgrade pip
 
 
 ```
 sudo apt update
-sudo apt-get install build-essential,python3.8,python3.8-dev,python3.8-venv
+sudo apt-get install build-essential,python3.X,python3.X-dev,python3.X-venv
 ```
 
 ### Python environments
