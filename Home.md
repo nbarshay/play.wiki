@@ -1,8 +1,11 @@
 ### Initial Setup
 
 Ubuntu 18.04
+
 Tesla V100
+
 Using python 3.8 (via apt-get install python3.8)
+
 Remember to upgrade pip
 
 
