@@ -11,7 +11,7 @@ Remember to upgrade pip
 
 ```
 sudo apt update
-sudo apt-get install build-essential,python3-venv
+sudo apt-get install build-essential,python3.8,python3.8-dev,python3.8-venv
 ```
 
 ### Python environments
