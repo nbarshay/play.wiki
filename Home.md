@@ -13,6 +13,7 @@ Remember to upgrade pip
 sudo apt update
 sudo apt-get install build-essential python3.X python3.X-dev python3.X-venv
 ```
+## Jupyter
 
 Jupyter setup (port 5000) (current external address: 35.239.151.173)
 https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address
