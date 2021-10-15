@@ -14,6 +14,10 @@ sudo apt update
 sudo apt-get install build-essential python3.X python3.X-dev python3.X-venv
 ```
 
+Jupyter setup (port 5000) (current external address: 35.239.151.173)
+
+https://towardsdatascience.com/running-jupyter-notebook-in-google-cloud-platform-in-15-min-61e16da34d52
+
 ## CUDA
 
 Follow OS specific instructions:
