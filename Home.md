@@ -1,10 +1,8 @@
 # Initial Setup
 
-Ubuntu 18.04
+Ubuntu 20.04
 
-Tesla V100
-
-Using python 3.6
+Using python 3.9
 
 Remember to upgrade pip
 
